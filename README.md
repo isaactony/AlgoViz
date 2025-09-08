@@ -4,9 +4,9 @@ A comprehensive Java Swing application for visualizing sorting, pathfinding, and
 
 ![Algorithm Visualizer](https://img.shields.io/badge/Java-17+-blue) ![License](https://img.shields.io/badge/License-MIT-green) ![Build](https://img.shields.io/badge/Build-Maven-orange)
 
-## 🎯 Features
+## Features
 
-### 📊 Sorting Algorithms
+### Sorting Algorithms
 - **Bubble Sort** - Compare adjacent elements and swap if needed
 - **Insertion Sort** - Build sorted array one element at a time
 - **Selection Sort** - Find minimum element and place at beginning
@@ -14,17 +14,17 @@ A comprehensive Java Swing application for visualizing sorting, pathfinding, and
 - **Quick Sort** - Partition around pivot element
 - **Heap Sort** - Use heap data structure for sorting
 
-### 🗺️ Pathfinding Algorithms
+### Pathfinding Algorithms
 - **Dijkstra's Algorithm** - Find shortest path in weighted graphs
 - **A* Search** - Informed search with heuristic functions
   - Manhattan Distance Heuristic
   - Euclidean Distance Heuristic
 - **Interactive Grid** - Click to add/remove walls, drag to move start/goal
 
-### 🔄 Recursion Demonstrations
+### Recursion Demonstrations
 - **Tower of Hanoi** - Classic recursive puzzle with optimal solution visualization
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Java 17 or higher
@@ -48,7 +48,7 @@ A comprehensive Java Swing application for visualizing sorting, pathfinding, and
    mvn exec:java
    ```
 
-## 🎮 How to Play
+## How to Play
 
 ### General Controls
 - **Space** - Play/Pause animation
@@ -64,12 +64,12 @@ A comprehensive Java Swing application for visualizing sorting, pathfinding, and
 5. **Metrics**: View step count, comparisons, swaps, and completion status
 
 **Color Legend:**
-- 🔵 **Blue** - Normal elements
-- 🟡 **Yellow** - Elements being compared
-- 🔴 **Red** - Elements being swapped
-- 🟢 **Green** - Highlighted elements
-- 🟣 **Purple** - Pivot element (Quick Sort)
-- 🔵 **Light Blue** - Active range (Merge Sort)
+- **Blue** - Normal elements
+- **Yellow** - Elements being compared
+- **Red** - Elements being swapped
+- **Green** - Highlighted elements
+- **Purple** - Pivot element (Quick Sort)
+- **Light Blue** - Active range (Merge Sort)
 
 ### Pathfinding Tab
 1. **Select Algorithm**: Choose Dijkstra or A* Search
@@ -83,13 +83,13 @@ A comprehensive Java Swing application for visualizing sorting, pathfinding, and
 6. **Run Algorithm**: Watch the pathfinding process unfold
 
 **Color Legend:**
-- ⚪ **Light Gray** - Empty cells
-- ⚫ **Dark Gray** - Walls/obstacles
-- 🟢 **Green** - Start position (S)
-- 🔴 **Red** - Goal position (G)
-- 🟡 **Yellow** - Frontier (nodes to explore)
-- 🔵 **Cyan** - Visited nodes
-- 🟣 **Purple** - Final path
+- **Light Gray** - Empty cells
+- **Dark Gray** - Walls/obstacles
+- **Green** - Start position (S)
+- **Red** - Goal position (G)
+- **Yellow** - Frontier (nodes to explore)
+- **Cyan** - Visited nodes
+- **Purple** - Final path
 
 ### Recursion Tab
 1. **Select Disk Count**: Choose number of disks (3-8)
@@ -101,7 +101,7 @@ A comprehensive Java Swing application for visualizing sorting, pathfinding, and
 - **Towers A, B, C** - Three pegs for disk movement
 - **Move Counter** - Track progress toward optimal solution
 
-## 📊 Algorithm Complexity
+## Algorithm Complexity
 
 | Algorithm | Time Complexity | Space Complexity | Notes |
 |-----------|----------------|------------------|-------|
@@ -115,7 +115,7 @@ A comprehensive Java Swing application for visualizing sorting, pathfinding, and
 | **A*** | O(b^d) | O(b^d) | Informed search |
 | **Tower of Hanoi** | O(2^n) | O(n) | Recursive solution |
 
-## 🎨 UI Features
+## UI Features
 
 ### Interactive Elements
 - **Real-time Metrics** - Live step counting and performance statistics
@@ -130,7 +130,7 @@ A comprehensive Java Swing application for visualizing sorting, pathfinding, and
 - `R` - Reset
 - `S` - Shuffle
 
-## 🏗️ Architecture
+## Architecture
 
 ### Core Components
 - **AnimationClock** - Central timing system for algorithm steps
@@ -149,7 +149,7 @@ src/main/java/com/algoviz/
 └── config/        # Configuration management
 ```
 
-## 🔧 Development
+## Development
 
 ### Building from Source
 ```bash
@@ -172,7 +172,7 @@ mvn exec:java
 3. Add to algorithm selector in panel
 4. Update documentation
 
-## 📝 Educational Use
+## Educational Use
 
 This visualizer is perfect for:
 - **Computer Science Education** - Understanding algorithm behavior
@@ -180,7 +180,7 @@ This visualizer is perfect for:
 - **Algorithm Analysis** - Comparing performance characteristics
 - **Interactive Learning** - Hands-on algorithm exploration
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit:
 - Bug reports
@@ -189,11 +189,11 @@ Contributions are welcome! Please feel free to submit:
 - UI improvements
 - Documentation updates
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Java Swing framework for UI components
 - Maven for build management
@@ -202,6 +202,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Happy Algorithm Learning! 🚀**
+**Happy Algorithm Learning!**
 
-*Built with ❤️ using Java Swing*
+*Built with Java Swing*
