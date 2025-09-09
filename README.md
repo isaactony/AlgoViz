@@ -3,6 +3,8 @@
 A comprehensive Java Swing application for visualizing sorting, pathfinding, and recursion algorithms with interactive controls and real-time animations.
 
 ![Algorithm Visualizer](https://img.shields.io/badge/Java-17+-blue) ![License](https://img.shields.io/badge/License-MIT-green) ![Build](https://img.shields.io/badge/Build-Maven-orange)
+<img width="2380" height="1772" alt="image" src="https://github.com/user-attachments/assets/343a6d9c-b364-405f-ad81-dd88ad60e8c1" />
+
 
 ## Features
 
